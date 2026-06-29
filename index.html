@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Pessoal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<div>
+
+<h1>Dashboard Diário</h1>
+
+<p id="date"></p>
+
+</div>
+
+<div class="clock" id="clock">
+
+00:00
+
+</div>
+
+</header>
+
+<section class="grid">
+
+<!-- Gastos -->
+
+<div class="card">
+
+<h2>💰 Gastos do Dia</h2>
+
+<input id="expenseName" type="text" placeholder="Descrição">
+
+<input id="expenseValue" type="number" placeholder="Valor">
+
+<button onclick="addExpense()">
+
+Adicionar
+
+</button>
+
+<h3>Total Hoje</h3>
+
+<span id="expenseTotal">
+
+R$ 0,00
+
+</span>
+
+<ul id="expenseList"></ul>
+
+</div>
+
+<!-- Gráfico -->
+
+<div class="card graph-card">
+
+<h2>📊 Gastos da Semana</h2>
+
+<canvas id="expenseChart"></canvas>
+
+</div>
+
+<!-- Calorias -->
+
+<div class="card">
+
+<h2>🔥 Calorias</h2>
+
+<input id="foodName" placeholder="Alimento">
+
+<input id="foodCalories" type="number" placeholder="Calorias">
+
+<button onclick="addCalories()">
+
+Adicionar
+
+</button>
+
+<div class="progress">
+
+<div id="calorieBar"></div>
+
+</div>
+
+<h3>
+
+<span id="calorieCurrent">
+
+0
+
+</span>
+
+/
+
+2500 kcal
+
+</h3>
+
+<ul id="foodList"></ul>
+
+</div>
+
+<!-- Checklist -->
+
+<div class="card">
+
+<h2>✅ Checklist</h2>
+
+<div class="task-row">
+
+<input id="taskInput" placeholder="Nova tarefa">
+
+<button onclick="addTask()">
+
++
+
+</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<!-- Estatísticas -->
+
+<div class="card stats">
+
+<h2>📈 Estatísticas</h2>
+
+<div class="stat">
+
+<span>Gastos</span>
+
+<strong id="statExpense">
+
+R$0
+
+</strong>
+
+</div>
+
+<div class="stat">
+
+<span>Calorias</span>
+
+<strong id="statCalories">
+
+0
+
+</strong>
+
+</div>
+
+<div class="stat">
+
+<span>Tarefas</span>
+
+<strong id="statTasks">
+
+0/0
+
+</strong>
+
+</div>
+
+<div class="stat">
+
+<span>Produtividade</span>
+
+<strong id="statProductivity">
+
+0%
+
+</strong>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
